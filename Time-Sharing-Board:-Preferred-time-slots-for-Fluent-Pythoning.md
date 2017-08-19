@@ -10,3 +10,9 @@ Members, enter the following info,
 I proposed starting on Monday. Geronimo!
 
 -kchawla-pi
+
+__________________________________________
+_Bethanyg_ (Slack and GitHub)
+US, Pacific (UTC -7 **PDT**, UTC -8 **PST**)
+M-F  (5am - 9am) / (6pm - 9pm)
+S/Sun (as needed/scheduled)
