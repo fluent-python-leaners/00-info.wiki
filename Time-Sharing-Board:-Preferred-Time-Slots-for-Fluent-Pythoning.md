@@ -33,7 +33,7 @@ __________________________________________
 US, Eastern (UTC -4 **EDT**, UTC -5 **EST**)  
 
 **Availability:**  
-M-F  (9am - 5pm) Duration: 2hrs
+M-F  (9am - 5pm) Duration: 2hrs  
 S/Sun (as needed/scheduled)  
 __________________________________________  
 
