@@ -24,3 +24,17 @@ M-F  (5am - 9am) / (6pm - 9pm)
 S/Sun (as needed/scheduled)  
 __________________________________________  
 
+__________________________________________
+### kchawla-pi 
+
+(_kchawla-pi_ on Slack | GitHub)  
+
+**Timezone:**   
+US, Eastern (UTC -4 **EDT**, UTC -5 **EST**)  
+
+**Availability:**  
+M-F  (9am - 5pm) Duration: 2hrs
+S/Sun (as needed/scheduled)  
+__________________________________________  
+
+
